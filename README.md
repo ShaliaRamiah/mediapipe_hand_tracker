@@ -67,7 +67,7 @@ mediapipe_hand_tracker/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/ShaliaRamiah/handGestureRecognition.git
+git clone https://github.com/ShaliaRamiah/mediapipe_hand_tracker.git
 cd mediapipe_hand_tracker
 ```
 
